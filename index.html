@@ -1,30 +1,107 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="description"
-        content="IAM: Identity-Aware Human Motion and Shape Joint Generation">
-  <meta name="keywords" content="Human Motion Generation, Body Shape, Multimodal, Identity-Aware">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IAM: Identity-Aware Human Motion and Shape Joint Generation</title>
+  <title>IAM: Identity-Aware Human Motion and Shape Joint Generation | 3DV 2027</title>
+  <meta name="description" content="IAM generates 3D human motion and body shape together from text and reference images, using diffusion to adapt movements to different body types.">
+  <link rel="canonical" href="https://vjwq.github.io/IAM/">
+  <meta property="og:title" content="IAM: Identity-Aware Human Motion and Shape Joint Generation | 3DV 2027">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="IAM">
+  <meta property="og:url" content="https://vjwq.github.io/IAM/">
+  <meta property="og:description" content="IAM generates 3D human motion and body shape together from text and reference images, using diffusion to adapt movements to different body types.">
+  <meta property="og:image" content="https://vjwq.github.io/IAM/preview.jpg">
+  <meta property="og:image:alt" content="IAM joint generation of motion and body shape">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IAM: Identity-Aware Human Motion and Shape Joint Generation | 3DV 2027">
+  <meta name="twitter:description" content="IAM generates 3D human motion and body shape together from text and reference images, using diffusion to adapt movements to different body types.">
+  <meta name="twitter:image" content="https://vjwq.github.io/IAM/preview.jpg">
+  <meta name="twitter:image:alt" content="IAM joint generation of motion and body shape">
+  <meta name="citation_title" content="IAM: Identity-Aware Human Motion and Shape Joint Generation">
+  <meta name="citation_author" content="Jia, Wenqi">
+  <meta name="citation_author" content="Li, Zekun">
+  <meta name="citation_author" content="Mittal, Abhay">
+  <meta name="citation_author" content="Tang, Chengcheng">
+  <meta name="citation_author" content="Guo, Chuan">
+  <meta name="citation_author" content="Wang, Lezi">
+  <meta name="citation_author" content="Rehg, James Matthew">
+  <meta name="citation_author" content="Tao, Lingling">
+  <meta name="citation_author" content="An, Sizhe">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_conference_title" content="International Conference on 3D Vision (3DV)">
+  <meta name="citation_arxiv_id" content="2604.25164">
+  <meta name="citation_abstract_html_url" content="https://vjwq.github.io/IAM/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "IAM: Identity-Aware Human Motion and Shape Joint Generation",
+  "headline": "IAM: Identity-Aware Human Motion and Shape Joint Generation",
+  "alternateName": "IAM",
+  "description": "IAM generates 3D human motion and body shape together from text and reference images, using diffusion to adapt movements to different body types.",
+  "url": "https://vjwq.github.io/IAM/",
+  "inLanguage": "en",
+  "sameAs": [
+    "https://arxiv.org/abs/2604.25164"
+  ],
+  "image": "https://vjwq.github.io/IAM/preview.jpg",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Wenqi Jia",
+      "url": "https://vjwq.github.io/"
+    },
+    {
+      "@type": "Person",
+      "name": "Zekun Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Abhay Mittal"
+    },
+    {
+      "@type": "Person",
+      "name": "Chengcheng Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Chuan Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Lezi Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "James Matthew Rehg"
+    },
+    {
+      "@type": "Person",
+      "name": "Lingling Tao"
+    },
+    {
+      "@type": "Person",
+      "name": "Sizhe An"
+    }
+  ],
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "International Conference on 3D Vision (3DV) 2027"
+  }
+}
+</script>
 
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
         rel="stylesheet">
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="./static/css/index.css">
-  <link rel="icon" href="./static/images/favicon.svg">
+  <link rel="stylesheet" href="./static/css/index.css?v=20261222">
+  <link rel="icon" type="image/jpeg" href="https://vjwq.github.io/imgs/icon1.jpg">
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
 </head>
 <body>
 
@@ -39,13 +116,14 @@
           <h1 class="title is-1 publication-title">
             <span style="color: #1f7fbe;">IAM:</span> Identity-Aware Human <span style="color: #1f7fbe;">M</span>otion and Shape Joint Generation
           </h1>
+          <p class="paper-venue">3DV 2027</p>
 
 
           <div class="is-size-5 publication-authors">
             <span class="author-block">
-              <a href="https://vjwq.github.io/">Wenqi Jia</a><sup>1</sup>,</span>
+              <a href="https://vjwq.github.io/">Wenqi Jia</a><sup>1,2</sup>,</span>
             <span class="author-block">
-              <a href="https://kunkun0w0.github.io/">Zekun Li</a><sup>2</sup>,</span>
+              <a href="https://kunkun0w0.github.io/">Zekun Li</a><sup>2,3</sup>,</span>
             <span class="author-block">
               <a href="https://www.abhaymittal.com/">Abhay Mittal</a><sup>2</sup>,
             </span>
@@ -77,16 +155,7 @@
 
           <div class="column has-text-centered">
             <div class="publication-links">
-              <!-- PDF Link. -->
-              <!-- <span class="link-block">
-                <a href="https://arxiv.org/pdf/2503.23300"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
-                  </span>
-                  <span>Paper</span>
-                </a>
-              </span> -->
+
               <span class="link-block">
                 <a href="https://arxiv.org/abs/2604.25164"
                    class="external-link button is-normal is-rounded is-dark">
@@ -108,7 +177,7 @@
               </span> -->
               <!-- Code Link. -->
               <span class="link-block">
-                <a href="https://github.com/VJWQ/IAM.git"
+                <a href="https://github.com/VJWQ/IAM"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fab fa-github"></i>
@@ -300,7 +369,7 @@
                   <div class="prompt-box identity humanml-prompt-box">
                     <div class="prompt-title">Identity Prompt:</div>
                     <div class="humanml-identity-content">
-                      <img src="./static/images/h3d-1.png" alt="" class="identity-reference-image">
+                      <img src="./static/images/h3d-1.png" alt="Identity reference for the throwing example" class="identity-reference-image">
                       <div class="prompt-text">"a male with a lean, athletic build"</div>
                     </div>
                   </div>
@@ -333,7 +402,7 @@
                   <div class="prompt-box identity humanml-prompt-box">
                     <div class="prompt-title">Identity Prompt:</div>
                     <div class="humanml-identity-content">
-                        <img src="./static/images/h3d-2.png" alt="" class="identity-reference-image">
+                        <img src="./static/images/h3d-2.png" alt="Identity reference for the jumping and spinning example" class="identity-reference-image">
                       <div class="prompt-text">"a female with a short, average build"</div>
                     </div>
                   </div>
@@ -366,7 +435,7 @@
                   <div class="prompt-box identity humanml-prompt-box">
                     <div class="prompt-title">Identity Prompt:</div>
                     <div class="humanml-identity-content">
-                        <img src="./static/images/h3d-3.png" alt="" class="identity-reference-image">
+                        <img src="./static/images/h3d-3.png" alt="Identity reference for the jogging example" class="identity-reference-image">
                       <div class="prompt-text">"a male with a lean, average build"</div>
                     </div>
                   </div>
@@ -399,7 +468,7 @@
                   <div class="prompt-box identity humanml-prompt-box">
                     <div class="prompt-title">Identity Prompt:</div>
                     <div class="humanml-identity-content">
-                        <img src="./static/images/h3d-4.png" alt="" class="identity-reference-image">
+                        <img src="./static/images/h3d-4.png" alt="Identity reference for the kicking example" class="identity-reference-image">
                       <div class="prompt-text">"a female with a slim build. she is tall, with long torso and legs"</div>
                     </div>
                   </div>
@@ -644,12 +713,19 @@
 
 <section class="section bottom-bg-section" id="BibTeX">
   <div class="container is-max-desktop content">
-    <h2 class="title">BibTeX</h2>
-    <pre><code>@article{jia2026iam,
-  author    = {Jia, Wenqi and Li, Zekun and Mittal, Abhay and Tang, Chengcheng and Guo, Chuan and Wang, Lezi and Rehg, James M. and Tao, Lingling and An, Sizhe},
-  title     = {IAM: Identity-Aware Human Motion and Shape Joint Generation},
-  journal   = {arXiv preprint},
-  year      = {2026},
+    <div class="cite-row">
+      <h2 class="title">BibTeX</h2>
+      <button id="copy-bib" type="button" aria-live="polite">Copy BibTeX</button>
+    </div>
+    <pre id="bib"><code>@inproceedings{jia2027iam,
+  title = {IAM: Identity-Aware Human Motion and Shape Joint Generation},
+  author = {Jia, Wenqi and Li, Zekun and Mittal, Abhay and Tang, Chengcheng and Guo, Chuan and Wang, Lezi and Rehg, James Matthew and Tao, Lingling and An, Sizhe},
+  booktitle = {International Conference on 3D Vision (3DV)},
+  year = {2027},
+  note = {Accepted for publication},
+  eprint = {2604.25164},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2604.25164}
 }</code></pre>
   </div>
 </section>
@@ -815,5 +891,22 @@
   });
 </script>
 
+<script>
+  document.getElementById('copy-bib').addEventListener('click', async function () {
+    const code = document.getElementById('bib');
+    try {
+      await navigator.clipboard.writeText(code.textContent.trim());
+      this.textContent = 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      this.textContent = 'Selected · Copy manually';
+    }
+    setTimeout(() => { this.textContent = 'Copy BibTeX'; }, 2200);
+  });
+</script>
 </body>
 </html>
